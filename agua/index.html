@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A água do tio Beto</title>
+<meta name="claude:search" content="Página interativa de memória de família feita de folhas antigas sobre água. A folha original aparece no fundo de uma água que ondula ao toque, o bilhete a lápis se escreve sozinho, um copo grande enche ao longo do dia, uma figura humana mostra quanto somos de água e uma lupa percorre os originais. Traz a transcrição completa. Tons de papel e azul de caneta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eff1f9,#0d1234);--ink:light-dark(#14194a,#e8ebfb);--soft:light-dark(#50578a,#a9b1dc);--pen:light-dark(#2f3fb4,#97a4ff);--red:light-dark(#b42639,#ff8390);--line:light-dark(#c9cee8,#2f3873);--fill:light-dark(#dfe3f5,#182052)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "STIX Two Text","Times New Roman",Times,serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.02em}h2{font-size:clamp(34px,5.4vw,60px)}h3{font-size:24px;line-height:1.2;letter-spacing:-.01em}
+p{margin:0;max-width:60ch}a{color:inherit}img,canvas{display:block}small{font-size:15px;color:var(--soft)}
+section{padding:clamp(76px,12vw,160px) max(6vw,20px)}.in{max-width:1080px;margin:auto}.ld{margin-top:18px;font-size:20px;line-height:1.5;color:var(--soft);max-width:44ch}
+button,input,summary{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.lk{background:none;border:0;padding:10px 0;min-height:44px;text-decoration:underline 1.5px var(--pen);text-underline-offset:5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.mar{position:relative;height:min(94svh,900px);min-height:600px;background:#141f6b;color:#fff;overflow:hidden}
+.mar canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
+.mar>img{position:absolute;left:50%;top:5%;width:min(90%,560px);transform:translateX(-50%) rotate(-3deg);opacity:.8}
+.mar div{position:absolute;left:max(6vw,20px);right:max(6vw,20px);bottom:clamp(28px,6vh,64px);pointer-events:none}
+.mar h1{font-size:clamp(54px,9.4vw,118px);line-height:.92;letter-spacing:-.035em;max-width:6.2em}
+.mar p{margin-top:18px;font-size:20px;line-height:1.4;max-width:30ch;color:#e4e8ff}
+@media(min-width:801px){.mar div{right:52%;bottom:auto;top:50%;transform:translateY(-50%)}}
+</style>
+<header class="mar" id="mar"><canvas id="agua" role="img" aria-label="A primeira folha original, vista através da água. A superfície ondula ao toque."></canvas>
+<div><h1>A água do tio Beto</h1><p>Folhas que ele deu para a minha mãe. Passe o dedo na água.</p></div></header>
+
+<style>
+.carta{padding-bottom:clamp(50px,8vw,110px)}.carta button{display:block;width:100%;padding:0;border:0;background:none}
+.carta canvas{width:100%;max-width:980px;height:auto;margin:auto;aspect-ratio:1244/420}
+.carta p{margin:44px auto 0;font-size:20px;max-width:46ch}
+</style>
+<section class="carta"><div class="in"><button id="reescreve" aria-label="Bilhete a lápis: Gui, foi o Beto que me deu. Toque para ver escrever de novo."><canvas id="letra" width="1244" height="420"></canvas></button>
+<p>É a letra dela, tirada do canto da primeira folha. Toque no bilhete para vê-lo ser escrito de novo.</p></div></section>
+
+<style>
+.dia{background:var(--fill)}.dia .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,8vw,110px);align-items:start}
+.vidro{position:sticky;top:24px}.vidro button{display:block;width:100%;border:0;padding:0;background:none}.vidro canvas{width:100%;height:clamp(330px,56vw,560px)}
+.pr{text-align:center;margin:16px auto 0;font-size:20px;min-height:3.2em;line-height:1.4}.pr b{font-weight:600}
+.ls{margin-top:34px}.lin{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;border-top:1px solid var(--line);line-height:1.25}
+.lin s{color:var(--soft);text-decoration-color:var(--red)}.lin i{color:var(--red)}.lin.ja{color:var(--pen)}
+.cps{display:flex;flex:none;margin-right:-8px}.copo{width:44px;height:52px;padding:0;border:0;background:none}
+.copo svg{display:block;margin:auto;width:26px;height:34px;overflow:visible}.copo path{fill:none;stroke:var(--pen);stroke-width:1.8;stroke-linejoin:round}.copo rect{fill:var(--pen);transform:scaleY(0);transform-origin:50% 100%;transform-box:fill-box;transition:transform .5s cubic-bezier(.2,.9,.3,1)}.copo[aria-pressed=true] rect{transform:none}
+@media(max-width:760px){.dia .in{grid-template-columns:minmax(0,1fr)}.vidro{position:static}.dia .tx{display:contents}.dia .cab{order:-1}}
+</style>
+<section class="dia"><div class="in">
+<div class="vidro"><button id="bebe" aria-label="Beber um copo"><canvas id="vidro"></canvas></button><p class="pr" id="pr" aria-live="polite"></p></div>
+<div class="tx"><div class="cab"><h2>Um dia em doze copos</h2><p class="ld">O roteiro da folha 4, com as correções feitas à mão. Toque no copo grande a cada copo que beber.</p></div>
+<div><div class="ls" id="ls"></div><button class="lk" id="zera">Começar o dia de novo</button><p><small>“Pequenos goles”, diz a folha, e água “não gelada”. São copos de 250 ml; com copo de 200 ml, ela pede 15.</small></p></div></div>
+</div></section>
+
+<style>
+.corpo .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,7vw,100px);align-items:center}
+.fig{position:relative}.fig svg{display:block;width:100%;height:clamp(380px,62vw,600px)}
+.op{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:26px}.op button{border:0;background:none;padding:8px 0;min-height:44px;font-size:20px;color:var(--soft);border-bottom:2px solid transparent}.op [aria-pressed=true]{color:var(--ink);border-color:var(--pen)}
+.pc{font-size:clamp(84px,14vw,168px);line-height:.95;letter-spacing:-.05em;font-variant-numeric:lining-nums;margin-top:22px}
+.saida{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}.saida p+p{margin-top:10px}
+@media(max-width:760px){.corpo .in{grid-template-columns:minmax(0,1fr)}.fig{order:2}}
+</style>
+<section class="corpo"><div class="in"><div><h2>Somos feitos de água</h2><div class="pc" id="pc" aria-live="polite">60%</div><div class="op" id="op" role="group" aria-label="Fase da vida"></div>
+<div class="saida"><p>A água que sai de nós em um dia, segundo a folha 2: <b>1.300 g</b> pela urina, <b>600 g</b> pela respiração, <b>500 g</b> pelo suor e <b>100 g</b> pelas fezes.</p><p>Soma <b>2.500 g</b>. É o que a bebida e a comida precisam repor.</p></div></div>
+<div class="fig"><svg id="fig" viewBox="0 0 300 560" role="img" aria-label="Figura humana cheia de água até a proporção escolhida"><defs><clipPath id="cl"></clipPath><linearGradient id="gr" x2="0" y2="1"><stop stop-color="#5c6fe0"/><stop offset="1" stop-color="#1c2a8c"/></linearGradient></defs><rect id="chao" width="300" height="560" fill="var(--fill)" clip-path="url(#cl)"/><g clip-path="url(#cl)"><path id="o2" fill="#7f8ff0" opacity=".5"/><path id="o1" fill="url(#gr)"/></g></svg></div></div></section>
+
+<style>
+.conta{background:#16206e;color:#fff}.conta small,.conta .ld{color:#cdd4ff}.conta .fr{font-size:clamp(32px,5.6vw,64px);line-height:1.18;letter-spacing:-.02em;margin-top:44px;max-width:17em}
+.conta output{border-bottom:3px solid #ff8c98;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.conta input{appearance:none;-webkit-appearance:none;width:100%;height:60px;background:linear-gradient(#8d9af0,#8d9af0) center/100% 2px no-repeat;margin:34px 0 10px;cursor:pointer;touch-action:pan-y}
+.conta input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:48px;border:0;background:#fff;border-radius:50% 50% 50% 50%/64% 64% 36% 36%;clip-path:path("M17 0C22 13 34 21 34 32A17 16 0 0 1 0 32C0 21 12 13 17 0Z")}
+.conta input::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:50%;background:#fff}
+</style>
+<section class="conta"><div class="in"><h2>A conta da folha 2</h2><p class="fr">Quem pesa <output id="kgv">75 kg</output> carrega <output id="ag">50 litros</output> de água e precisa repor <output id="lit">2,5 litros</output> por dia.</p>
+<input id="kg" type="range" min="40" max="120" value="75" aria-label="Peso em quilos"><p id="mais" class="ld"></p><p style="margin-top:20px"><small>A regra é 5% de dois terços do peso. É do documento, não uma prescrição: quem tem doença nos rins ou no coração, ou limite de líquidos, segue o que o médico definiu.</small></p></div></section>
+
+<style>
+.orig{overflow:clip}.orig .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,6vw,90px);align-items:start}
+.mesa{position:relative;user-select:none;-webkit-user-select:none}.mesa img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.lupa{position:absolute;width:172px;height:172px;margin:-86px 0 0 -86px;border-radius:50%;border:5px solid #e9ebf5;outline:1.5px solid #14194a;background-repeat:no-repeat;background-color:#ccd2ea;box-shadow:0 14px 26px #0a0e3a66;touch-action:none;cursor:grab;left:70%;top:20%}
+.lupa::after{content:"";position:absolute;left:50%;top:50%;width:19px;height:92px;margin:80px 0 0 -9.5px;background:linear-gradient(90deg,#1c2783,#4a5cd0 45%,#141c66);border-radius:4px 4px 10px 10px;transform-origin:50% -80px;transform:rotate(-42deg)}
+.lupa:active{cursor:grabbing}.falta{aspect-ratio:3/4;display:grid;place-content:center;padding:30px;text-align:center;border:1.5px dashed var(--soft);color:var(--soft);font-size:21px}
+[hidden]{display:none!important}.op.n button{min-width:44px;font-size:28px}
+.tr{margin-top:26px}summary{cursor:pointer;min-height:44px;padding:8px 0;font-size:20px;text-decoration:underline 1.5px var(--pen);text-underline-offset:5px}
+.t{padding-top:14px}.t p{margin-bottom:.85em}.t h4{margin:1.4em 0 .5em;font-size:18px;font-weight:600}.t ul{padding-left:1.1em}.t .av{color:var(--red);font-weight:600}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:16px;margin:0 0 1em}td,th{text-align:left;padding:7px 14px 7px 0;border-bottom:1px solid var(--line)}
+@media(max-width:760px){.orig .top{grid-template-columns:minmax(0,1fr)}.mesa,.falta{margin-inline:calc(20px - max(6vw,20px))}}
+</style>
+<section class="orig"><div class="in top"><div><h2>As folhas, de perto</h2><p class="ld">Arraste a lupa para ler os sublinhados, as emendas à caneta e a marca de copo no papel.</p><div class="op n" id="fo" role="group" aria-label="Escolha a folha"></div><p id="leg"></p></div>
+<div><div class="mesa" id="mesa"><img id="im" src="gp1.jpg" alt="Folha 1"><div class="lupa" id="lupa" tabindex="0" role="slider" aria-label="Lupa. Use as setas para mover." aria-valuenow="0" aria-valuetext="sobre a folha"></div></div><div class="falta" id="falta" hidden>A folha 3 ainda não foi fotografada. O lugar dela está guardado.</div>
+<div class="tr" id="tr">
+<details data-f="1"><summary>Ler a transcrição da folha 1</summary><div class="t">
+<p class="av">Registro histórico. Não siga a orientação de recusar remédio ou soro.</p>
+<p>Qualquer tratamento de desintoxicação ou reestruturação individual deve abranger as quatro dimensões do homem:</p><h4>BIO-PSICO-SOCIAL-ESPIRITUAL<br>(Aspectos físicos, psíquicos, sociais e espirituais)</h4>
+<p>Toda toxina ou droga (fumo e álcool), além da degeneração física, da dependência psíquica, leva à desestruturação social e espiritual.</p>
+<p>Se quisermos a reestruturação individual de uma pessoa devemos abordar os aspectos BIO-PSICO-SOCIAL-ESPIRITUAL.</p>
+<p>Todas as vezes que tentamos desintoxicar ou tratar um dependente químico com outra tipo de droga (remédio ou medicamento), apenas estamos substituindo a sua dependência química. Os processos mais antigos que substituíam drogas “pesadas” por [mais] “leves” (tratamento gradativo) até a sua eliminação por completo estão superados. Tentar controlar o homem quimicamente (nervoso com calmante, depressivo com estimulante, etc.), estabelecendo um equilíbrio BIO-PSICO com medicamentos está ultrapassado.</p>
+<p>Nosso organismo dispõe de substâncias melhores e mais eficientes (endorfina, adrenalina) do que os fármacos.</p>
+<p>Aparentemente, e para os familiares, é mais fácil e mais cômodo uma simples injeção (que pode durar até 30 dias) deixa nossos filhos sem causar “problemas” por algum tempo, mas, em termos de tratamento, só estamos adiando a solução.</p>
+<h4>DROGA NÃO SE TRATA COM DROGA.</h4>
+<p>Mesmo na desintoxicação física não devemos utilizar nenhum tipo de medicamento (até mesmo o soro).</p>
+<p>Todo processo natural, no qual o próprio organismo humano reage, apesar de ser mais lento, é sempre mais eficiente.</p>
+<p>Devemos nos lembrar de que o nosso organismo está sempre sofrendo a influência de toxinas que se encontram no meio-ambiente:</p>
+<ul><li>No ar que respiramos: poeira do asfalto, monóxido de carbono dos carros, fumaças das fábricas, etc.</li><li>Nos alimentos que comemos: agro-tóxico das frutas e vegetais, hormônios de rações para animais.</li></ul>
+<p>Assim sendo a desintoxicação que se segue deve ser praticada por qualquer pessoa.</p>
+<h4>DESINTOXICAÇÃO FÍSICA</h4><p>Toda toxina que entra em nosso organismo só sai (naturalmente) por FEZES, URINA e SUOR. Desta forma devemos estimular nosso organismo para eliminá-las por estes processos.</p>
+<h4>ÁGUA (urina)</h4><p>Uma pessoa adulta perde diariamente dois litros ou mais de água. Esta água é expelida pela urina, pela respiração, pela transpiração e em parte pelas fezes. Além disto nós devemos renovar toda água do nosso organismo pelo menos um vez por mês.</p>
+<p>Todas as células estão imersas em água. Quando recém-nascidos somos 90% de água; crianças 70%; adultos 60%; velhos 58%.</p>
+<p>A perda de água significa o aparecimento de desequilíbrios orgânicos (doenças e velhice). A perda de 10% de água provoca sintomas de angústia, desânimo, depressão, distúrbios corporais variados como delírios, alucinações (O uso da maconha, cocaína e álcool chegam a atingir tais níveis, ou mais).</p>
+<p>Os alimentos que tomamos, frutas e hortaliças, nos fornecem um litro por dia. Tomar líquidos durante as refeições é prejudicial (altera o “bolo” alimentar). Enquanto se faz a mastigação dos alimentos, estes se misturam e amolecem som a saliva. No estômago os alimentos são embebidos do suco gástrico.</p></div></details>
+<details data-f="2" hidden><summary>Ler a transcrição da folha 2</summary><div class="t">
+<p>Quanto mais puro e natural for este suco [à mão: gástrico], tanto mais fácil será a digestão, e melhores serão as substâncias nutritivas elaboradas no aparelho digestivo. Donde se conclui que se misturarmos os alimentos com líquidos estranhos: água, vinho, cerveja, refrigerante ou sucos, adulteram-se os sucos gástricos e a digestão entorpece. Os sucos rarefazem a tal ponto que se tornam insensíveis para favorecer a digestão, e o bolo alimentar, em lugar de servir de alimento, será um tormento para o estômago.</p>
+<p>O intervalo antes das refeições deverá ser de pelo menos uma hora, e de duas horas depois sem ingerir líquidos.</p>
+<p>A água refrescante e ativa fortemente as secreções intestinais e movimentos peristálticos. Ela excita as glândulas exócrinas a aumentar as suas secreções e estimula o anabolismo e o catabolismo, sendo portanto um alimento que influí no desenvolvimento físico, e serve de veículo para a expulsão das matérias desassimiladas e toxinas.</p>
+<p>A água ainda exerce a regularização e distribuição do calor animal, segundo a sua maior ou menor evaporação pelos pulmões e pela pele. Pelos pulmões, eliminamos aproximadamente meio litro de água por dia. A evaporação pulmonar tira-nos aproximadamente 15% do calor do organismo. A água entra na composição dos tecidos; forma parte integrante das moléculas protéicas; entra na formação do plasma sangüíneo, da linfa e dos demais humores do organismo.</p>
+<p>A água regula o metabolismo e equilibra o peso. Serve tanto para os regimes de emagrecer ou engorda. As células de gordura que se desfazem fornecem muitos detritos ácidos que são expulsos pela água. A água auxilia as glândulas sudoríparas e, principalmente, os rins, na drenagem dos venenos (toxinas) do corpo.</p>
+<p>A ação refrescante, desintoxicante e ligeiramente purgativa da água, é mais pronunciada de manhã, do que à tarde, e à tarde, por sua vez, que à noite.</p>
+<p>O cálculo de volume de água necessária ao organismo, considerando os arranjos celulares, será de 5% de 2/3 do peso do indivíduo.</p>
+<div class="scroll"><table><tr><th>Peso</th><th>Volume de água</th><th>Necessidade diária</th><th>p/ desintoxicar</th></tr><tr><td>30 kg</td><td>20 litros</td><td>1,0 litros</td><td>+ 200 ml</td></tr><tr><td>60 kg</td><td>40 litros</td><td>2,0 litros</td><td>+ 400 ml</td></tr><tr><td>75 kg</td><td>50 litros</td><td>2,5 litros</td><td>+ 500 ml</td></tr></table></div>
+<p>Para eliminação dos tecidos adiposos (gordura) e das toxinas devemos beber a mais, diariamente, meio litro de água além da quantidade necessária para o nosso peso normal.</p>
+<p>A temperatura ideal para água de consumo é a ambiente. Nunca gelada ou fria, pois contrai as nossas vísceras. Em certos tratamentos a água morna é aconselhável.</p>
+<p>Em caso de prisão de ventre, pela manhã, em jejum, misturar uma colher de mel na água. Se não melhorar tomar água morna com mel.</p>
+<p>A água não é absorvida pelo estômago. Ela percorre o intestino e é absorvida pela circulação. Daí, parte para o fígado e depois para o coração. No coração, a água, já fazendo parte do sangue chega pela aurícula direita e vai para o ventrículo direito, daí para o pulmão, até ser absorvida pelo vaso capilar. Uma vez no pulmão, a água se combina com o oxigênio transformando em sangue arterial.</p>
+<p>Sempre que uma substância orgânica reage com oxigênio, o produto final apresentará gás carbônico, ácido sulfurico e ácido fosfórico. Esses produtos finais são nocivos ao organismo e devem ser eliminados. Essas toxinas, através da circulação, chegam aos rins e à pele, para serem eliminadas pela urina e pelo suor. Quando temos uma vida saudável o corpo produz uréia e amônia, que se transformam para eliminação como urina e fezes.</p>
+<p>A água metabolisada em nosso corpo é excretada por quatro maneiras: 1- por expiração (em forma de vapor), 600 gramas por dia; 2- pelos poros (suor), 500 gramas por dia; 3- pela urina, 1.300 gramas por dia; 4- pelas fezes, 100 gramas por dia. TOTAL 2.500 GRAMAS POR DIA.</p></div></details>
+<details data-f="4" hidden><summary>Ler a transcrição da folha 4</summary><div class="t"><h4>COMO BEBER ÁGUA</h4><p>A água deve ser natural (do filtro, não gelada) e bebida em pequenos goles (30 gramas).</p>
+<div class="scroll"><table><tr><td>JEJUM</td><td>[número refeito à mão] copos</td></tr><tr><td>Após o banho</td><td>1 copo</td></tr><tr><td>No intervalo até o almoço</td><td>2 copos</td></tr><tr><td>Uma hora antes do almoço</td><td>1 copo</td></tr><tr><td>ALMOÇO (não beber líquidos)</td><td>******</td></tr><tr><td><s>Duas</s> [à mão: UMA] horas depois do almoço</td><td>1 copo</td></tr><tr><td>No intervalo entre o almoço e o jantar</td><td>[à mão: 3] copos</td></tr><tr><td>Uma hora antes do jantar</td><td>1 copo</td></tr><tr><td>JANTAR (não beber líquidos)</td><td>******</td></tr><tr><td><s>Duas</s> [à mão: UMA] horas depois do jantar</td><td>1 copo</td></tr><tr><td>AO DEITAR</td><td>1 copo</td></tr><tr><th>TOTAL</th><th>12 copos</th></tr></table></div>
+<p>À mão, ao lado do almoço e do jantar: 2 h.</p>
+<p>NOTA: No caso de prisão de ventre nos dois copos em jejum misturar e adoçar com mel. Se persistir, além de misturar mel amornar a água. Se for copo d 250 ml (copo de requeijão) são 12 copos por dia. Se for copo de 200 ml (copo comum) são 15 copos por dia. Aumentar no intervalo da manhã para 4 copos e no intervalo da tarde para 3 copos.</p></div></details>
+<details data-f="5" hidden><summary>Ler a transcrição da folha 5</summary><div class="t"><p class="av">Registro histórico. Água não cura alcoolismo, e parar de beber de repente pode ser perigoso para quem tem dependência. Procure atendimento.</p>
+<h4>ALCOOLISMO (A cura pela água)</h4>
+<p>Quando o indivíduo começa a beber, explicando que para ele o álcool é um sedativo ou um estimulante para melhorar o trabalho, criar, ter idéias melhores, e quando diz que para ele não faz mal... é o primeiro sinal do alcoolismo. “Eu paro a hora que quiser.”... É o segundo estágio. “Comigo não tem mais jeito.” É caso terminal.</p>
+<p>Não é a periodicidade que determina o grau do alcoolismo. Conheço um alcoolista que bebe de 6 em 6 meses. (Durante a engorda do seus bezerros no pasto não bebe, no dia da venda entra em coma alcóolica, não sabe aparar de beber).</p>
+<p>Quando o indivíduo não bebe durante a semana, mas no clube, em casa ou no seu lazer de fim de semana não consegue ficar sem beber - é um sinal de alcoolismo.</p>
+<p>Quando em todos os programas, como churrasco, aniversário, festas, encontros, barzinhos, restaurantes e bate-papos, a bebida, está presente e é obrigatória - é sinal de alcoolismo.</p>
+<p>Quando o seu trabalho, o clube e programas sem bebida ficam “chatos” - é o alcoolismo.</p>
+<p>Faça um teste com você mesmo:</p><p>1o. - Ficar uma semana (de segunda-feira a domingo), sem beber bebida alcóolica e verificar se faz falta ou altera seu comportamento ou humor nos ambientes;</p><p>2o. - Ir a aniversários, festas ou churrascos e não beber. Verificar se sua alegria e participação alterou. Se houver alteração procure tratar imediatamente.</p>
+<p>A intoxicação por álcool pode ser resolvida pelo consumo de água. Quem não experimentou não sabe o sabor de uma água fresca em dia de ressaca. A quantidade de água durante a ressaca deve ser: 2 vezes a quantidade de cerveja bebida; 3 vezes a quantidade de vinho bebido; 7 vezes a quantidade de bebida destilada tomada.</p>
+<h4>TRATAMENTO</h4><p>1o. - Pare de beber;</p><p>2o. - Elimine de sua alimentação:</p><ul><li>Açúcar, mel, melado e xaropes (sorvetes, enlatados, ketchup, etc.)</li><li>Refrigerantes e sucos artificiais;</li><li>Cafeína (café, chocolate, coca-cola, pepsi-cola, etc.)</li><li>Medicamentos (para resfriado ou tosse, principalmente), que contenham álcool ou cafeína,</li><li>Carne “vermelha” (carne de animais, bacon, salsicha, lingüiça, presunto, salame, etc.);</li><li>Temperos e condimentos picantes.</li></ul>
+<p>3o. - Todas as vezes que sentir vontade de beber, beba um copo de água.</p><p>4o. - Faça a dieta da água exposta anteriormente (12 copos por dia).</p><p>5o. - Alimentação:</p>
+<ul><li>Alimentos naturais não processados: Verde (verduras, alface, couve, repolho, folhas de um modo geral, etc); Frutas (com bagaço, principalmente laranja, mexerica, limão, maçã, etc); Legumes; Fibras (frutas com bagaço, couve, mandioca, etc.);</li><li>Peixes e aves (peito);</li><li>Laticínios, leite, iogurte natural, queijo branco;</li><li>Grãos integrais;</li><li>Todas as tardes tomar um prato de sopa de cará (inhame);</li><li>Demais alimentos naturais.</li></ul></div></details></div></div></div></section>
+
+<style>
+.hoje{background:var(--fill)}.al{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px clamp(28px,6vw,90px)}
+.al h3{font-size:clamp(28px,3.6vw,40px);color:var(--red);line-height:1.12}.al p+p{margin-top:14px}.al strong{font-weight:600}
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:6px clamp(28px,6vw,90px);padding:24px 0;border-top:1px solid var(--line)}.par:first-child{margin-top:60px}
+.par q{font-style:italic;font-size:21px;line-height:1.35;color:var(--soft)}
+@media(max-width:760px){.al,.par{grid-template-columns:minmax(0,1fr)}}
+footer{background:#141f6b;color:#fff;padding:clamp(80px,13vw,150px) 20px;text-align:center;font-size:clamp(28px,4.6vw,48px);line-height:1.2;letter-spacing:-.02em}footer p{margin:auto}
+</style>
+<section class="hoje"><div class="in"><h2>Guardar com carinho, ler com os olhos de hoje</h2>
+<div class="al"><h3>Álcool e outras drogas: não siga o tratamento das folhas</h3><div><p>Elas mandam recusar qualquer remédio, “até mesmo o soro”, e falam em cura do alcoolismo pela água. Isso é perigoso. <strong>Em quem tem dependência, parar de beber de repente pode causar convulsões e delirium tremens, que podem matar.</strong> Existe tratamento com remédio, e ele funciona. Água não reverte intoxicação por álcool, e ninguém deve largar calmante ou antidepressivo por conta própria.</p><p><strong>Emergência: SAMU, 192.</strong> Para tratamento, procure um CAPS AD ou o posto de saúde, pelo SUS.</p><p><small>Fontes: <a href="https://www.msdmanuals.com/pt/profissional/tópicos-especiais/drogas-ilícitas-e-intoxicantes/intoxicação-e-abstinência-de-álcool">Manual MSD</a> e <a href="https://www.ufrgs.br/telessauders/perguntas/como-realizar-o-manejo-ambulatorial-farmacologico-da-abstinencia-alcoolica/">TelessaúdeRS, UFRGS</a>.</small></p></div></div>
+<div><div class="par"><q>Tomar líquidos durante as refeições é prejudicial.</q><p>Para a maioria das pessoas, água na refeição não atrapalha a digestão. Gelada também não.</p></div>
+<div class="par"><q>Misturar uma colher de mel na água.</q><p>Nunca para bebês com menos de 1 ano: há risco de botulismo.</p></div>
+<div class="par"><q>A perda de 10% de água provoca [...] delírios.</q><p>Nesse ponto é emergência médica. Confusão ou delírio pede socorro, não só um copo de água.</p></div>
+<div class="par"><q>Alimentos naturais não processados.</q><p>Continua valendo: frutas, verduras, legumes, grãos integrais e água ao longo do dia.</p></div></div></div></section>
+<footer><p>Do Beto para a minha mãe.<br>Da minha mãe para mim.</p><p style="font-size:20px;letter-spacing:0;margin-top:34px"><a href="../">Voltar para o álbum</a></p></footer>
+
+<script src="imagens.js"></script>
+<script>{
+const $=i=>document.getElementById(i),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,br=(x,d=0)=>x.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const dpr=()=>Math.min(devicePixelRatio||1,2);
+// roda fn(t) somente enquanto o elemento está na tela
+const vivo=(el,fn)=>{let on=0,id=0;const f=t=>{id=0;fn(t);if(on)id=requestAnimationFrame(f)};const io=new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting;if(on&&!id)id=requestAnimationFrame(f)});io.observe(el)};
+
+/* 1. Água sobre a folha */
+{const cv=$('agua'),gl=(()=>{try{return cv.getContext('webgl',{alpha:false,antialias:false})}catch(e){return null}})();
+let velho=cv,feito=0;
+// sem WebGL: a mesma água, calculada em canvas 2D
+const plano=()=>{if(feito)return;feito=1;const c=document.createElement('canvas'),x=c.getContext('2d',{alpha:false});c.setAttribute('role','img');c.setAttribute('aria-label',velho.getAttribute('aria-label'));velho.replaceWith(c);const I=new Image();let W=0,H=0,G,K,a,b,base,sai,dst,ux=0,uy=0,pro=0;
+const mede=()=>{const w=c.clientWidth,h=c.clientHeight;if(!w||!I.complete||!I.naturalWidth)return;const s=Math.min(1,Math.sqrt(300000/(w*h)));W=w*s|0;H=h*s|0;c.width=W;c.height=H;const l=w>800,pw=(l?Math.min(w*.46,h*.74):w*.97)*s,ph=pw*1.278,g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3045a8');g.addColorStop(1,'#0f175c');x.fillStyle=g;x.fillRect(0,0,W,H);
+x.save();x.translate(l?W*.735:W*.5,l?H*.53:pw*.639+H*.045);x.rotate(l?.055:-.035);x.shadowColor='#060b3acc';x.shadowBlur=30*s;x.shadowOffsetX=14*s;x.shadowOffsetY=24*s;x.drawImage(I,-pw/2,-ph/2,pw,ph);x.restore();
+const f=x.createLinearGradient(0,H*(l?.75:.46),0,H*(l?1.15:.74));f.addColorStop(0,'#0e165900');f.addColorStop(1,l?'#0e1659cc':'#0e1659ee');x.fillStyle=f;x.fillRect(0,0,W,H);
+base=x.getImageData(0,0,W,H);sai=x.createImageData(W,H);dst=new Uint8ClampedArray(sai.data.buffer);G=(W>>1)+1;K=(H>>1)+1;a=new Float32Array(G*K);b=new Float32Array(G*K)};
+const gota=(X,Y,f,r)=>{if(!a)return;X*=G;Y*=K;for(let j=Math.max(1,Y-r*2|0);j<Math.min(K-1,Y+r*2);j++)for(let i=Math.max(1,X-r*2|0);i<Math.min(G-1,X+r*2);i++)a[j*G+i]-=f*Math.exp(-((i-X)**2+(j-Y)**2)/(r*r))};
+const no=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]};
+c.addEventListener('pointerdown',e=>{[ux,uy]=no(e);gota(ux,uy,3.6,3.4)});c.addEventListener('pointermove',e=>{const[X,Y]=no(e),d=Math.hypot((X-ux)*G,(Y-uy)*K);if(d>1.5){const n=Math.min(16,Math.ceil(d/3));for(let i=1;i<=n;i++)gota(ux+(X-ux)*i/n,uy+(Y-uy)*i/n,.5,2.4);ux=X;uy=Y}});
+I.onload=()=>{const ro=new ResizeObserver(mede);ro.observe(c);mede();vivo(c,t=>{if(!a)return;if(!calmo&&t>pro){gota(pro?.1+Math.random()*.8:.62,pro?.08+Math.random()*.6:.25,pro?2:3.4,3.2);pro=t+3400}
+for(let j=1;j<K-1;j++)for(let i=j*G+1,e=i+G-2;i<e;i++)b[i]=((a[i-1]+a[i+1]+a[i-G]+a[i+G])*.5-b[i])*.982;[a,b]=[b,a];
+const T=calmo?0:t/1000,B=base.data,sy=new Float32Array(W);for(let X=0;X<W;X++)sy[X]=Math.cos(X*.03-T*.9)*1.1;
+for(let Y=0,o=0;Y<H;Y++){const gy=Math.min(K-2,Math.max(1,Y>>1))*G,sx=Math.sin(Y*.034+T)*1.1;for(let X=0;X<W;X++,o+=4){const k=gy+Math.min(G-2,Math.max(1,X>>1)),dx=a[k-1]-a[k+1],dy=a[k-G]-a[k+G];let u=X+dx*16+sx|0,v=Y+dy*16+sy[X]|0;u=u<0?0:u>=W?W-1:u;v=v<0?0:v>=H?H-1:v;const q=(v*W+u)*4,l=(dx+dy)*46;dst[o]=B[q]+l;dst[o+1]=B[q+1]+l;dst[o+2]=B[q+2]+l;dst[o+3]=255}}x.putImageData(sai,0,0)})};I.src=IMG.agua};
+if(!gl)plano();else{
+const V='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}',F=`precision highp float;uniform vec2 R,C,S;uniform float T,A,L;uniform sampler2D P,H;
+vec2 rot(vec2 p){float c=cos(A),s=sin(A);return vec2(c*p.x+s*p.y,-s*p.x+c*p.y);}
+float caixa(vec2 q,float b){vec2 d=abs(q)-S*.5;return 1.-smoothstep(-b,b,max(d.x,d.y));}
+float cau(vec2 p){vec2 i=p;float c=0.;for(int n=0;n<4;n++){float t=T*.35*(1.-.28*float(n+1));i=p+vec2(cos(t-i.x)+sin(t+i.y),sin(t-i.y)+cos(t+i.x));c+=1./length(vec2(p.x/(sin(i.x+t)/.006),p.y/(cos(i.y+t)/.006)));}c/=4.;c=1.17-pow(c,1.4);return clamp(pow(abs(c),8.),0.,1.);}
+void main(){vec2 p=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/L,r=R/L;vec2 h=(texture2D(H,p/r).xy-.5)*2.;
+vec2 n=h*vec2(1.)+.022*vec2(sin(p.y*.021+T*.9)+sin((p.x+p.y)*.013-T*.7),cos(p.x*.019-T*.8)+sin(p.y*.017+T*.6));
+vec2 q=p+n*34.;float f=p.y/r.y;vec3 c=mix(vec3(.19,.27,.66),vec3(.06,.09,.36),smoothstep(0.,1.,f));
+float k=cau(mod(q*.011,6.2832)-250.);c+=k*vec3(.07,.09,.16);
+c*=1.-.5*caixa(rot(q-C-vec2(14.,26.)),26.);vec2 l=rot(q-C);float m=caixa(l,.8);
+vec3 t=texture2D(P,l/S+.5).rgb;t=t*vec3(.9,.97,1.1)*(.9+k*.16);c=mix(c,t,m);
+float fundo=smoothstep(DE,ATE,f);c=mix(c,vec3(.055,.085,.35),fundo*FO);
+float e=max(0.,dot(normalize(vec3(-n*2.4,1.)),normalize(vec3(-.45,-.6,.66)))-.66);c+=pow(e*2.6,2.)*.4;gl_FragColor=vec4(c,1.);}`;
+const larga=()=>cv.clientWidth>800;let pr,U,GW,GH,a,b,px,vez='',tx=[];
+const prog=l=>{const f=F.replace('DE',l?'.75':'.46').replace('ATE',l?'1.15':'.74').replace('FO',l?'.8':'.93'),p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,V],[gl.FRAGMENT_SHADER,f]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));gl.attachShader(p,x)}gl.linkProgram(p);gl.useProgram(p);U=n=>gl.getUniformLocation(p,n);const k=gl.getAttribLocation(p,'a');gl.enableVertexAttribArray(k);gl.vertexAttribPointer(k,2,gl.FLOAT,false,0,0);gl.uniform1i(U('P'),0);gl.uniform1i(U('H'),1)};
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+for(let i=0;i<2;i++){tx[i]=gl.createTexture();gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tx[i]);for(const[k,v]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,v)}
+gl.activeTexture(gl.TEXTURE0);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array([200,208,235]));
+const im=new Image();im.onload=()=>{gl.activeTexture(gl.TEXTURE0);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);setTimeout(()=>gota(.62,.2,calmo?0:3.4),500)};im.src=IMG.agua;
+const mede=()=>{const w=cv.clientWidth,h=cv.clientHeight,d=dpr();if(!w)return;cv.width=w*d;cv.height=h*d;gl.viewport(0,0,cv.width,cv.height);const l=larga(),k=l+'';if(k!==vez){prog(l);vez=k}
+const gw=Math.round(w/(w>800?6:3)),gh=Math.round(h/(w>800?6:3));if(gw!==GW||gh!==GH){GW=gw;GH=gh;a=new Float32Array(GW*GH);b=new Float32Array(GW*GH);px=new Uint8Array(GW*GH*4)}
+const pw=l?Math.min(w*.46,h*.74):w*.97;gl.uniform2f(U('R'),cv.width,cv.height);gl.uniform1f(U('L'),d);gl.uniform2f(U('S'),pw,pw*1.278);gl.uniform2f(U('C'),l?w*.735:w*.5,l?h*.53:pw*.639+h*.045);gl.uniform1f(U('A'),l?.055:-.035)};
+const gota=(x,y,f,r=3)=>{if(!a)return;const X=x*GW,Y=y*GH;for(let j=Math.max(1,Y-r*2|0);j<Math.min(GH-1,Y+r*2);j++)for(let i=Math.max(1,X-r*2|0);i<Math.min(GW-1,X+r*2);i++)a[j*GW+i]-=f*Math.exp(-((i-X)**2+(j-Y)**2)/(r*r))};
+const passo=()=>{for(let j=1;j<GH-1;j++)for(let i=j*GW+1,e=i+GW-2;i<e;i++)b[i]=((a[i-1]+a[i+1]+a[i-GW]+a[i+GW])*.5-b[i])*.982;[a,b]=[b,a]};
+let ux=0,uy=0,pro=0;const no=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]};
+cv.addEventListener('pointerdown',e=>{[ux,uy]=no(e);gota(ux,uy,3.6)});cv.addEventListener('pointermove',e=>{for(const v of e.getCoalescedEvents?.()||[e]){const[x,y]=no(v),d=Math.hypot((x-ux)*GW,(y-uy)*GH);if(d>1.5){const n=Math.min(12,Math.ceil(d/3));for(let i=1;i<=n;i++)gota(ux+(x-ux)*i/n,uy+(y-uy)*i/n,.45,2.2);ux=x;uy=y}}});
+const ro=new ResizeObserver(mede);ro.observe(cv);mede();
+vivo(cv,t=>{if(!calmo&&t>pro){if(pro)gota(.1+Math.random()*.8,.08+Math.random()*.6,1.7);pro=t+3800}
+passo();for(let j=1;j<GH-1;j++)for(let i=1;i<GW-1;i++){const k=j*GW+i,o=k*4;px[o]=Math.max(0,Math.min(255,128+(a[k-1]-a[k+1])*105));px[o+1]=Math.max(0,Math.min(255,128+(a[k-GW]-a[k+GW])*105))}
+for(let i=0;i<GW;i++)for(const k of[i,(GH-1)*GW+i])px[k*4]=px[k*4+1]=128;for(let j=0;j<GH;j++)for(const k of[j*GW,j*GW+GW-1])px[k*4]=px[k*4+1]=128;
+gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,GW,GH,0,gl.RGBA,gl.UNSIGNED_BYTE,px);gl.uniform1f(U('T'),calmo?0:t/1000);gl.drawArrays(gl.TRIANGLES,0,3)});
+cv.addEventListener('webglcontextlost',plano);if(gl.isContextLost()||!gl.getProgramParameter(gl.getParameter(gl.CURRENT_PROGRAM),gl.LINK_STATUS))plano()}}
+
+/* 2. O bilhete se escreve: vermelho guarda a ordem do traço, verde guarda a tinta */
+{const cv=$('letra'),x=cv.getContext('2d'),W=cv.width,H=cv.height,im=new Image();let D,O,t0=0,id=0;
+const pinta=k=>{const m=getComputedStyle(cv).color.match(/[\d.]+/g).map(Number),d=O.data;for(let i=0;i<d.length;i+=4){d[i]=m[0];d[i+1]=m[1];d[i+2]=m[2];d[i+3]=D[i+1]*Math.max(0,Math.min(1,(k*1.03-D[i]/255)*50))}x.putImageData(O,0,0)};
+const f=t=>{t0=t0||t;const k=Math.min(1,(t-t0)/3600);pinta(k);id=k<1?requestAnimationFrame(f):0};
+const vai=()=>{if(!D)return;cancelAnimationFrame(id);t0=0;if(calmo)pinta(1);else id=requestAnimationFrame(f)};
+im.onload=()=>{x.drawImage(im,0,0);D=x.getImageData(0,0,W,H).data;O=x.createImageData(W,H);pinta(1);const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();vai()}},{threshold:.6});io.observe(cv)};im.src=IMG.letra;
+$('reescreve').onclick=vai;const mo=new MutationObserver(()=>D&&!id&&pinta(1));mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>D&&!id&&pinta(1))}
+
+/* 3. O copo do dia */
+{const M=[['Em jejum',1],['Depois do banho',1],['No intervalo até o almoço',2],['Uma hora antes do almoço',1],['Almoço',0],['<s>Duas horas</s> Uma hora depois do almoço',1],['Entre o almoço e o jantar',3],['Uma hora antes do jantar',1],['Jantar',0],['<s>Duas horas</s> Uma hora depois do jantar',1],['Ao deitar',1]],Q=[];
+$('ls').innerHTML=M.map(([t,n],m)=>`<div class="lin" data-m="${m}"><span>${t}</span>${n?'<div class="cps">'+Array.from({length:n},()=>{Q.push(m);const k=Q.length;return`<button class="copo" id="c${k-1}" aria-pressed="false" aria-label="Copo ${k}"><svg viewBox="0 0 26 34" aria-hidden="true"><clipPath id="k${k}"><path d="M3 4H23L20 31H6Z"/></clipPath><g clip-path="url(#k${k})"><rect y="8" width="26" height="24"/></g><path d="M1.5 1.5H24.5L21 32.5H5Z"/></svg></button>`}).join('')+'</div>':'<i>sem líquidos</i>'}</div>`).join('');
+const h=new Date(),key='beto-'+h.getFullYear()+'-'+(h.getMonth()+1)+'-'+h.getDate();let st=[];try{st=(JSON.parse(localStorage.getItem(key))||[]).filter(i=>i>=0&&i<12)}catch(e){}
+const N=48,y=new Float32Array(N),v=new Float32Array(N);let nv=st.length;
+const nome=m=>M[m][0].replace(/<s>.*<\/s> /,''),mostra=()=>{for(let i=0;i<12;i++)$('c'+i).setAttribute('aria-pressed',st.includes(i));const p=Q.findIndex((_,i)=>!st.includes(i));document.querySelectorAll('.lin').forEach(e=>e.classList.toggle('ja',p>=0&&+e.dataset.m===Q[p]));
+$('pr').innerHTML=p<0?'<b>Doze copos.</b> São 3 litros, o dia está completo.':st.length?`<b>${st.length} de 12</b>, ou ${br(st.length*.25,2)} L. O próximo: ${nome(Q[p]).toLowerCase()}.`:'O copo está vazio. O primeiro é em jejum.';try{localStorage.setItem(key,JSON.stringify(st))}catch(e){}};
+const splash=f=>{if(calmo)return;const c=N*(.35+Math.random()*.3);for(let i=0;i<N;i++)v[i]+=f*Math.exp(-((i-c)**2)/14)};
+for(let i=0;i<12;i++)$('c'+i).onclick=()=>{st=st.includes(i)?st.filter(k=>k!==i):[...st,i];splash(6);mostra()};
+$('bebe').onclick=()=>{const p=Q.findIndex((_,i)=>!st.includes(i));if(p>=0)st=[...st,p];splash(9);mostra()};$('zera').onclick=()=>{st=[];splash(5);mostra()};mostra();
+const cv=$('vidro'),x=cv.getContext('2d');let lx=null;$('bebe').addEventListener('pointermove',e=>{if(lx!==null&&!calmo){const d=Math.max(-14,Math.min(14,e.clientX-lx));for(let i=0;i<N;i++)v[i]+=d*(i/N-.5)*.16}lx=e.clientX});$('bebe').addEventListener('pointerleave',()=>lx=null);
+vivo(cv,t=>{const d=dpr(),w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==(w*d|0)||cv.height!==(h*d|0)){cv.width=w*d;cv.height=h*d}x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);
+nv+=(st.length-nv)*(calmo?1:.07);for(let s=0;s<2;s++){for(let i=0;i<N;i++){const l=y[i?i-1:0],r=y[i<N-1?i+1:i];v[i]+=(l+r-2*y[i])*.2-y[i]*.012;v[i]*=.975}for(let i=0;i<N;i++)y[i]+=v[i]*.5}
+const cs=getComputedStyle(cv),pen=cs.getPropertyValue('color'),T=14,B=h-16,tw=Math.min(w*.4,h*.36),bw=tw*.74,c=w/2,hw=k=>bw+(tw-bw)*k,H=B-T,sup=B-12-(H-46)*nv/12;
+const forma=o=>{x.beginPath();x.moveTo(c-tw+o,T);x.lineTo(c-bw+o,B-20);x.quadraticCurveTo(c-bw+o+2,B-o,c-bw+20+o,B-o);x.lineTo(c+bw-20-o,B-o);x.quadraticCurveTo(c+bw-o-2,B-o,c+bw-o,B-20);x.lineTo(c+tw-o,T)};
+x.save();forma(7);x.clip();if(nv>.02){for(const[of,al]of[[5,.35],[0,1]]){const g=x.createLinearGradient(0,sup,0,B);g.addColorStop(0,'#6b7dea');g.addColorStop(1,'#1c2a8c');x.globalAlpha=al;x.fillStyle=g;x.beginPath();x.moveTo(0,h);for(let i=0;i<N;i++){const X=c-tw+2*tw*i/(N-1);x.lineTo(X,sup-of+(of?-y[i]*.7:y[i])+(calmo?0:Math.sin(i*.22+t*.0016+of)*1.6))}x.lineTo(w,h);x.fill()}
+x.globalAlpha=.28;x.fillStyle='#fff';x.beginPath();x.moveTo(c-tw*.8,T);x.lineTo(c-tw*.66,T);x.lineTo(c-bw*.68,B-26);x.lineTo(c-bw*.78,B-26);x.fill()}x.restore();x.globalAlpha=1;
+x.strokeStyle=pen;x.lineWidth=2;x.lineJoin='round';forma(0);x.stroke();x.beginPath();x.lineWidth=1.2;for(let k=1;k<=12;k++){const Y=B-12-(H-46)*k/12,X=c+hw((B-Y)/H);x.moveTo(X+7,Y);x.lineTo(X+(k%3?13:21),Y)}x.stroke();x.fillStyle=pen;x.font='16px "STIX Two Text",serif';x.textBaseline='middle';for(let k=3;k<=12;k+=3){const Y=B-12-(H-46)*k/12;x.fillText(k,c+hw((B-Y)/H)+27,Y+1)}})}
+
+/* 4. O corpo */
+{const A=[['Recém-nascido',90,'<ellipse cx="150" cy="332" rx="58" ry="62"/><path d="M104 398Q150 372 196 398Q232 414 236 452Q232 470 214 458L200 446Q206 482 200 500Q226 508 224 530Q214 548 186 540Q160 532 150 520Q140 532 114 540Q86 548 76 530Q74 508 100 500Q94 482 100 446L86 458Q68 470 64 452Q68 414 104 398Z"/>',268],
+['Criança',70,'<circle cx="150" cy="208" r="44"/><path d="M134 246H166V262Q202 264 210 292L228 392Q228 408 214 406Q206 404 204 394L190 330L192 400L186 534Q184 548 170 548Q156 548 156 534L152 424H148L144 534Q144 548 130 548Q116 548 114 534L108 400L110 330L96 394Q94 404 86 406Q72 408 72 392L90 292Q98 264 134 262Z"/>',164],
+['Adulto',60,'<ellipse cx="150" cy="50" rx="35" ry="42"/><path d="M135 84H165V108Q214 112 224 146L246 290Q246 310 232 310Q220 308 218 296L196 186L194 270Q202 310 198 350L188 532Q186 550 170 550Q156 550 155 534L152 336H148L145 534Q144 550 130 550Q114 550 112 532L102 350Q98 310 106 270L104 186L82 296Q80 308 68 310Q54 310 54 290L76 146Q86 112 135 108Z"/>',8],
+['Velho',58,'<ellipse cx="140" cy="82" rx="34" ry="40"/><path d="M130 114L160 112L164 134Q210 140 220 172L236 300Q236 318 222 318Q212 316 210 304L192 214L192 290Q200 326 196 362L188 532Q186 550 170 550Q156 550 155 534L151 354H147L144 534Q143 550 129 550Q114 550 112 532L102 362Q98 326 104 290L104 212L84 304Q82 316 71 318Q58 316 59 300L76 170Q88 140 130 136Z"/><path d="M243 296V549H249V296Q249 280 232 281Q219 283 219 294H225Q226 287 233 287Q243 287 243 296Z"/>',42]];
+let i=2,nv=0,alvo=0;const s=$('op');s.innerHTML=A.map((a,k)=>`<button id="id${k}">${a[0]}</button>`).join('');
+const poe=k=>{i=k;$('cl').innerHTML=A[k][2];$('pc').textContent=A[k][1]+'%';alvo=550-(550-A[k][3])*A[k][1]/100;[...s.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===k))};
+A.forEach((_,k)=>$('id'+k).onclick=()=>{poe(k);if(!calmo)nv=Math.max(nv,520)});poe(2);nv=calmo?alvo:548;
+const on=(t,f,a)=>{let d='M0 560';for(let X=0;X<=300;X+=10)d+=`L${X} ${(nv+Math.sin(X*.028+t*f)*a).toFixed(1)}`;return d+'L300 560Z'};
+vivo($('fig'),t=>{nv+=(alvo-nv)*(calmo?1:.045);const a=calmo?0:3+Math.min(9,Math.abs(alvo-nv)*.06);$('o1').setAttribute('d',on(t,.002,a));$('o2').setAttribute('d',on(-t,.0016,a+3))})}
+
+/* 5. A conta */
+{const f=()=>{const p=+$('kg').value,l=p*2/3*.05;$('kgv').textContent=p+' kg';$('ag').textContent=br(p*2/3)+' litros';$('lit').textContent=br(l,1)+' litros';$('mais').textContent=`Para “desintoxicar”, a folha soma ${br(l*200)} ml: ao todo, ${(l*4.8).toLocaleString("pt-BR",{maximumFractionDigits:1})} copos de 250 ml.`};$('kg').oninput=f;f()}
+
+/* 6. A lupa */
+{const Z=2.5,L=$('lupa'),I=$('im'),G={1:['As quatro dimensões do homem e a água no corpo.',.8,.14],2:['A digestão, a conta do peso e o caminho da água.',.36,.2],3:[''],4:['O dia em copos, com os números refeitos à caneta.',.63,.33],5:['O alcoolismo, um teste consigo mesmo e a alimentação.',.46,.32]};let X=.8,Y=.14,at=1,dr=null;
+const poe=()=>{const w=I.clientWidth,h=I.clientHeight;X=Math.max(.02,Math.min(.98,X));Y=Math.max(.02,Math.min(.98,Y));L.style.left=X*100+'%';L.style.top=Y*100+'%';L.style.backgroundSize=`${w*Z}px ${h*Z}px`;L.style.backgroundPosition=`${81-X*w*Z}px ${81-Y*h*Z}px`;L.setAttribute('aria-valuenow',Math.round(Y*100))};
+const abre=n=>{at=n;const f=n!==3;$('mesa').hidden=!f;$('falta').hidden=f;$('leg').textContent=G[n][0];if(f){I.src=`gp${n}.jpg`;I.alt='Folha '+n;L.style.backgroundImage=`url(gp${n}.jpg)`;X=G[n][1];Y=G[n][2];poe()}[...$('fo').children].forEach((b,k)=>b.setAttribute('aria-pressed',k+1===n));document.querySelectorAll('#tr details').forEach(d=>d.hidden=+d.dataset.f!==n)};
+$('fo').innerHTML=[1,2,3,4,5].map(n=>`<button id="f${n}" aria-label="Folha ${n}">${n}</button>`).join('');for(let n=1;n<6;n++)$('f'+n).onclick=()=>abre(n);
+L.onpointerdown=e=>{L.setPointerCapture(e.pointerId);dr=[e.clientX,e.clientY,X,Y];e.preventDefault();L.focus({preventScroll:true})};L.onpointermove=e=>{if(!dr)return;X=dr[2]+(e.clientX-dr[0])/I.clientWidth;Y=dr[3]+(e.clientY-dr[1])/I.clientHeight;poe()};L.onpointerup=L.onpointercancel=()=>dr=null;
+I.onclick=e=>{const r=I.getBoundingClientRect();X=(e.clientX-r.left)/r.width;Y=(e.clientY-r.top)/r.height;poe()};L.onkeydown=e=>{const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d){e.preventDefault();X+=d[0]*.03;Y+=d[1]*.02;poe()}};
+const ro=new ResizeObserver(poe);ro.observe(I);abre(1)}
+}</script></body></html>
