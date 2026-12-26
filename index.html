@@ -3,7 +3,7 @@
 <title>A melhor publicitária do mundo</title>
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f4b14b">
 <meta property="og:title" content="A melhor publicitária do mundo"><meta property="og:description" content="Ela só assinou duas campanhas: Gui e Xande."><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
-<meta property="og:url" content="https://guitunes.github.io/melhor-publicitaria-do-mundo/"><meta property="og:image" content="https://guitunes.github.io/melhor-publicitaria-do-mundo/convite.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://melhor-publicitaria-do-mundo.vercel.app/"><meta property="og:image" content="https://melhor-publicitaria-do-mundo.vercel.app/convite.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%234b1727'/><circle cx='16' cy='16' r='11' fill='%233f78b5'/><circle cx='16' cy='16' r='6.5' fill='%23f4b14b'/></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500..800&family=Figtree:ital,wght@0,400..700;1,400..700&display=swap">
 <style>
@@ -165,7 +165,13 @@ const carrega=q=>{const v=q.querySelector('video');if(v&&!v.src){v.src=v.dataset
 const acorda=q=>{const v=carrega(q);if(!v)return;v.muted=true;const p=v.play();if(p)p.then(()=>{q.classList.add('on');q.classList.remove('toque')}).catch(e=>{if(e.name==='NotAllowedError')q.classList.add('toque')});else q.classList.add('on')};
 const dorme=q=>{const v=q.querySelector('video');if(v)v.pause()};
 const estrelas=(q,x,y,n)=>{if(calmo)return;for(let i=0;i<(n||12);i++){const s=document.createElement('i'),a=Math.random()*6.283,d=40+Math.random()*100;s.className='po';s.style.cssText=`left:${x}px;top:${y}px;--x:${Math.cos(a)*d}px;--y2:${Math.sin(a)*d}px;animation-delay:${Math.random()*.14}s`;q.append(s);setTimeout(()=>s.remove(),1050)}};
-{const Q=[...document.querySelectorAll('.q')],perto=new IntersectionObserver(l=>l.forEach(e=>{const q=e.target,v=q.querySelector('video');if(e.isIntersecting)carrega(q);else if(v.src){v.pause();v.removeAttribute('src');v.load();q.classList.remove('on')}}),{rootMargin:'1700px 400px'}),ve=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting?acorda(e.target):dorme(e.target)),{threshold:.3});
+/* fila de carregamento: primeiro o que está na tela, depois um vizinho por vez */
+{const Q=[...document.querySelectorAll('.q')],V=q=>q.querySelector('video'),ok=v=>v.readyState>2||v.error,espera=new Set,
+solta=q=>{const v=V(q);if(v.src){v.pause();v.removeAttribute('src');v.load();q.classList.remove('on')}},
+fila=()=>{if(Q.some(q=>{const v=V(q);return v&&v.src&&!ok(v)}))return;let m,p=1e9;espera.forEach(q=>{if(V(q).src)return;const r=q.getBoundingClientRect(),d=Math.max(r.top-innerHeight,-r.bottom,0);if(d<p){p=d;m=q}});if(m)carrega(m)},
+perto=new IntersectionObserver(l=>{l.forEach(e=>{const q=e.target;if(e.isIntersecting)espera.add(q);else{espera.delete(q);solta(q)}});fila()},{rootMargin:'1700px 400px'}),
+ve=new IntersectionObserver(l=>{l.forEach(e=>{e.target.vis=e.isIntersecting;e.isIntersecting?acorda(e.target):dorme(e.target)});if(Q.some(q=>q.vis&&!ok(V(q))))espera.forEach(q=>{if(!q.vis&&!ok(V(q)))solta(q)});fila()},{threshold:.3});
+Q.forEach(q=>{const v=V(q);if(v)['canplay','error'].forEach(n=>v.addEventListener(n,fila))});
 Q.forEach(q=>{if(q.querySelector('video')){if(!q.closest('.tf')&&!calmo){perto.observe(q);ve.observe(q)}else if(calmo)q.classList.add('toque')}
 q.addEventListener('click',e=>{const r=q.getBoundingClientRect(),k=e.detail===0;estrelas(q,k?r.width/2:e.clientX-r.left,k?r.height/2:e.clientY-r.top);const v=q.querySelector('video');if(!v)return;if(v.paused)acorda(q);else if(calmo)v.pause()})})}
 /* sete corações: um por capítulo */
